@@ -1,0 +1,133 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500&display=swap');
+
+.resume-section {
+  background-color: #0d0d14;
+  min-height: calc(100vh - 70px);
+  padding: 0 0 80px 0;
+}
+
+/* ── Hero ── */
+.resume-hero {
+  padding: 80px 80px 60px;
+}
+
+.resume-label {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.75rem;
+  letter-spacing: 3px;
+  color: #b8983f;
+  text-transform: uppercase;
+  margin: 0 0 20px 0;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.resume-heading {
+  font-family: 'Playfair Display', serif;
+  font-size: 7rem;
+  font-weight: 900;
+  color: #f0ead8;
+  margin: 0;
+  line-height: 1;
+  letter-spacing: -2px;
+}
+
+.resume-dot {
+  color: #b8983f;
+}
+
+.resume-divider {
+  height: 1px;
+  background: #2a2a3a;
+  margin: 0 0 60px 0;
+}
+
+/* ── PDF Viewer ── */
+.resume-viewer-wrap {
+  margin: 60px auto;          
+  width: 70%;                
+  max-width: 900px;          
+  
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid #2a2a3a;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+}
+
+.resume-viewer-bar {
+  background: #1a1a2a;
+  padding: 14px 20px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border-bottom: 1px solid #2a2a3a;
+}
+
+.resume-dot-red {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #b8983f;
+  display: inline-block;
+}
+
+.resume-filename {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.8rem;
+  color: #888;
+  letter-spacing: 1px;
+}
+
+.resume-viewer-body {
+  background: #0d0d14;
+  height: 80vh;
+}
+
+.resume-iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+  display: block;
+}
+
+/* ── Download ── */
+.resume-download-wrap {
+  display: flex;
+  justify-content: center;
+  margin-top: 40px;
+}
+
+.resume-download-btn {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.75rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  font-weight: 600;
+  background: #b8983f;
+  color: #0d0d14;
+  padding: 14px 32px;
+  border-radius: 3px;
+  text-decoration: none;
+  transition: background 0.2s;
+}
+
+.resume-download-btn:hover {
+  background: #d4af52;
+}
+
+/* ── Responsive ── */
+@media (max-width: 768px) {
+  .resume-hero {
+    padding: 50px 24px 40px;
+  }
+  .resume-heading {
+    font-size: 4rem;
+  }
+  .resume-viewer-wrap {
+    margin: 0 16px;
+  }
+  .resume-viewer-body {
+    height: 60vh;
+  }
+}
